@@ -1,0 +1,11 @@
+{
+ "method": "lowercase user prompt, replace ids by <id> and digits by #, then exact match of a dev prompt against train prompts of the same contract",
+ "tool": {
+  "dev_tasks": 60,
+  "same_template_as_train": 56
+ },
+ "sql": {
+  "dev_tasks": 60,
+  "same_template_as_train": 48
+ }
+}
