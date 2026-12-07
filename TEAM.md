@@ -4,7 +4,7 @@ Tên nhóm: cá nhân (NguyenTheTruong) · Lớp: L3A · Repo: K5-L3A-Track3-Day
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyen The Truong (trưởng nhóm) | 2A202603393 | làm toàn bộ | chưa |
+| 1 | Nguyen The Truong (trưởng nhóm) | 2A202603393 | làm toàn bộ | có |
 
 # Cá nhân
 
